@@ -9556,6 +9556,12 @@ fn about(p: &Palette, cx: &mut App) -> Vec<AnyElement> {
             .text_color(p.text_secondary)
             .child(t!("Rust + GPUI ile yazılmış, hiç donmayan hafif dosya yöneticisi."))
             .into_any_element(),
+        div()
+            .px_1()
+            .text_xs()
+            .text_color(p.text_tertiary)
+            .child("made by mr frank ofc")
+            .into_any_element(),
         section(p, t!("Açık kaynak")),
         link_row(
             p,
