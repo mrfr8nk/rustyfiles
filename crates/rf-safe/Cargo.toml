@@ -1,0 +1,28 @@
+[package]
+name = "rf-safe"
+description = "The Safe: a password-locked encrypted vault (encrypted folder) for rustyfiles"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[lib]
+name = "rf_safe"
+path = "src/lib.rs"
+
+[[bin]]
+name = "safe"
+path = "src/bin/safe.rs"
+
+[dependencies]
+anyhow.workspace = true
+thiserror.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+tar.workspace = true
+aes-gcm.workspace = true
+argon2.workspace = true
+rand.workspace = true
+
+[dev-dependencies]
+tempfile = "3"
